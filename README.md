@@ -1,5 +1,9 @@
 # Expense Tracker – C# Windows Forms
+## Project Screenshots
 
+### Dashboard
+
+![Expense Tracker Dashboard](screenshots/dashboard.png)
 ## About the Project
 Expense Tracker is a desktop application developed using C# Windows Forms and SQL Server. It helps users manage their daily income and expenses in one place.
 
